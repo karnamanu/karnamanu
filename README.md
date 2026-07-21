@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋 I'm Manoj B M<br><br>🎓 Final Year B.Tech Information Science & Engineering Student  <br>💻 Passionate about Java, Data Structures & Full Stack Development  <br>🚀 Currently preparing for Software Developer roles  <br>🌱 Learning: DSA with Java, MERN Stack, AWS Cloud  <br>🛠️ Skills: Java, JavaScript, React, Node.js, Express, MongoDB, SQL  <br>📌 Projects: Product store, Wanderlust - Hotel booking App, Salon Appointment System  <br>🎯 Goal: To become a skilled Full Stack / Software Engineer  <br>
+Hi 👋 I'm Manoj B M<br><br>🎓  B.Tech Information Science & Engineering Student  <br>💻 Passionate about Java, Data Structures & Full Stack Development System Design  <br>🚀 Currently preparing for Software Developer roles  <br>🌱 Learning: DSA with Java, MERN Stack, AWS Cloud  <br>🛠️ Skills: Java, JavaScript, React, Node.js, Express, MongoDB, SQL  <br>📌 Projects: Product store, Wanderlust - Hotel booking App, Salon Appointment System  <br>🎯 Goal: To become a skilled Full Stack / Software Engineer  <br>
 
 
 ## 🌐 Socials:
